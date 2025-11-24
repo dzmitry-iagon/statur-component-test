@@ -1,7 +1,7 @@
 <script lang="ts">
-	// import PaymentPlanList from './PaymentPlanList.svelte';
+	import PaymentPlanList from './PaymentPlanList.svelte';
 	// import ProjectInfo from './ProjectInfo.svelte';
-	import WalletsList from './WalletsList.svelte';
+	// import WalletsList from './WalletsList.svelte';
 
 	interface ILauncherDataProps {
 		title: string;
@@ -21,8 +21,8 @@
 			<h2 class="mb-4 text-[46px]/[56px] font-bold text-title-light">{subtitle}</h2>
 			<div class="text-4/[28px] text-center text-description-dark">{description}</div>
 		</div>
-		<WalletsList />
-		<!-- <PaymentPlanList /> -->
+		<!-- <WalletsList /> -->
+		<PaymentPlanList />
 		<!-- <ProjectInfo /> -->
 	</div>
 </div>
